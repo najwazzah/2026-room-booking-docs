@@ -1,25 +1,33 @@
-# RoomBooking Mobile App
+# RoomBooking Project
 
-This repository contains the **mobile application** for the RoomBooking project, built using **Flutter**.  
-The app is designed to provide a mobile interface for booking rooms, integrated with the backend API.
+## Deskripsi
+RoomBooking adalah aplikasi untuk melakukan pemesanan ruangan. Project ini terdiri dari backend (ASP.NET Core), frontend (React + TypeScript), dan dokumentasi (Docs).
 
----
+## Arsitektur
+Frontend (React) → Backend (ASP.NET Core) → Database (SQL Server/SQLite)
 
-- User login & authentication
-- View available rooms
-- Book and cancel reservations
-- Sync with backend API
+## Teknologi
+- Backend: ASP.NET Core, Entity Framework, AutoMapper, DTO
+- Frontend: React + TypeScript
+- Database: SQL Server / SQLite
+- Infra: Docker, GitHub Actions
 
----
+## Alur Kerja
+1. User login
+2. User memilih ruangan
+3. User melakukan booking
+4. Data tersimpan di database
 
-- **Framework:** Flutter
-- **Language:** Dart
-- **State Management:** Provider / Riverpod (choose one)
-- **API Integration:** HTTP / Dio package
+## API Spec
+- `GET /api/rooms` → ambil daftar ruangan
+- `POST /api/rooms` → tambah ruangan
+- `PUT /api/rooms/{id}` → update ruangan
+- `DELETE /api/rooms/{id}` → hapus ruangan
+- `POST /api/auth/login` → login user
 
----
+## Cara Menjalankan
+- Backend: `dotnet run`
+- Frontend: `npm start`
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/najwazzah/2026-room-booking-mobile.git
-   cd 2026-room-booking-mobile
+## Refleksi
+Project ini mengajarkan integrasi backend dan frontend, penggunaan DTO, AutoMapper, serta dokumentasi workflow dengan Project Board.
